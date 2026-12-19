@@ -1,6 +1,10 @@
 # Kennedy Channeling Assistant
 
-Mark the wave pivots you see. This MotiveWave study draws the **base**, **acceleration** and **deceleration** channels as soon as each has enough points. The count stays yours. The overlay places no orders and emits no alerts.
+Mark the wave pivots on your MotiveWave chart. The study draws the **base**, **acceleration** and **deceleration** channels as soon as you supply each set of anchors. It supports rising and falling counts. You choose the wave labels. The study places no orders and sends no alerts.
+
+**[Download the v1.0.0 JAR](https://github.com/qseworks/motivewave-kennedy-channeling-assistant/releases/download/v1.0.0/KennedyChannelingAssistant.jar)** · [Release notes](https://github.com/qseworks/motivewave-kennedy-channeling-assistant/releases/tag/v1.0.0) · [Installation](#add-the-study)
+
+> The packaged study passed 1,618 headless checks. Desktop import, native mouse handling and restoring pivots after reopening a workspace remain unverified in MotiveWave.
 
 ![Rising example with a blue base, orange acceleration and violet deceleration channel](docs/bullish.png)
 
@@ -8,9 +12,11 @@ Mark the wave pivots you see. This MotiveWave study draws the **base**, **accele
 
 ## Add the study
 
-1. Use a MotiveWave installation with a Java 25 compatible SDK. Build `dist/KennedyChannelingAssistant.jar` [from source](#build-and-test) or use the supplied JAR.
+1. Use a MotiveWave installation that supports Java 25 studies. Download `KennedyChannelingAssistant.jar` from the [v1.0.0 release](https://github.com/qseworks/motivewave-kennedy-channeling-assistant/releases/tag/v1.0.0) or [build it from source](#build-and-test). The source archives are for developers.
 2. On a temporary chart, choose **Study → All Studies → Import** and select the JAR. See [MotiveWave's import guide](https://docs.motivewave.com/knowledge-base/study/add-a-custom-study).
 3. Search for **Kennedy Channeling Assistant** or choose **Study → QSE Works**. Start on a linear price chart with standard time bars and enough history to cover the whole count.
+
+The v1.0.0 download has SHA-256 checksum `88d153f8e4b588edfe59a7aff922caa2458185eade0de10bfc6b989ad9ac1369`.
 
 ## Mark a count
 
@@ -49,7 +55,7 @@ The first move from P0 to P1 sets the direction. Each arrow names the boundary w
 
 Both boundaries begin at the first direct-line anchor and project to the plot's right edge. Turn projection off to end both at the second direct-line anchor. Each layout uses MotiveWave's double-precision time and price translations for the actual bar starts. On equal-width time bars, a weekend gap consumes only the space the chart displays. The parallel uses the same slope through its own pivot. The dashed midline bisects their vertical separation.
 
-Use **linear prices**. On transformed scales the drawing follows displayed coordinates, so a midpoint can differ from the arithmetic price midpoint. Log charts, variable-width bars and charts with duplicate start times are outside the tested desktop scope.
+Use **linear prices**. On transformed scales the drawing follows displayed coordinates, so a midpoint can differ from the arithmetic price midpoint. Use standard time bars with unique start times. Log charts and variable-width bars are outside the supported scope.
 
 Pivots are snapshots stored in study settings. Save the chart normally. A developing candle's later high or low will not move a mark automatically. Each chart pick binds the count to the symbol, bar size and regular-hours flag. If these change, return to the original chart or reset. A count entered entirely by hand has no symbol binding until the first chart pick.
 
