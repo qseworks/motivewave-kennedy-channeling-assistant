@@ -20,7 +20,7 @@ import java.util.List;
 import static com.qseworks.kennedy.Channels.*;
 
 @StudyHeader(namespace="com.qseworks", id="KENNEDY_CHANNELING_ASSISTANT",
-    name="Kennedy Channeling Assistant", label="Kennedy Channels", menu="QSE Works",
+    name="Kennedy Channeling Assistant", label="Kennedy Channels", menu="qseworks",
     desc="Mark P0, P1, P2, P3, A and B on the chart. Use linear prices and standard time bars.",
     overlay=true, signals=false, strategy=false, supportsBarUpdates=false)
 public class KennedyChannelingAssistant extends Study {

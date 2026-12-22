@@ -4,7 +4,7 @@ Mark the wave pivots on your MotiveWave chart. The study draws the **base**, **a
 
 **[Download the v1.0.0 JAR](https://github.com/qseworks/motivewave-kennedy-channeling-assistant/releases/download/v1.0.0/KennedyChannelingAssistant.jar)** · [Release notes](https://github.com/qseworks/motivewave-kennedy-channeling-assistant/releases/tag/v1.0.0) · [Installation](#add-the-study)
 
-> The packaged study passed 1,618 headless checks. Desktop import, native mouse handling and restoring pivots after reopening a workspace remain unverified in MotiveWave.
+> The packaged study passed 1,619 headless checks. Desktop import, native mouse handling and restoring pivots after reopening a workspace remain unverified in MotiveWave.
 
 ![Rising example with a blue base, orange acceleration and violet deceleration channel](docs/bullish.png)
 
@@ -14,9 +14,9 @@ Mark the wave pivots on your MotiveWave chart. The study draws the **base**, **a
 
 1. Use a MotiveWave installation that supports Java 25 studies. Download `KennedyChannelingAssistant.jar` from the [v1.0.0 release](https://github.com/qseworks/motivewave-kennedy-channeling-assistant/releases/tag/v1.0.0) or [build it from source](#build-and-test). The source archives are for developers.
 2. On a temporary chart, choose **Study → All Studies → Import** and select the JAR. See [MotiveWave's import guide](https://docs.motivewave.com/knowledge-base/study/add-a-custom-study).
-3. Search for **Kennedy Channeling Assistant** or choose **Study → QSE Works**. Start on a linear price chart with standard time bars and enough history to cover the whole count.
+3. Search for **Kennedy Channeling Assistant** or choose **Study → qseworks**. Start on a linear price chart with standard time bars and enough history to cover the whole count.
 
-The v1.0.0 download has SHA-256 checksum `88d153f8e4b588edfe59a7aff922caa2458185eade0de10bfc6b989ad9ac1369`.
+The v1.0.0 download has SHA-256 checksum `fb27e67f9092405af4649e7391ac8b531ce4062ee96f2342b22efed63a773265`.
 
 ## Mark a count
 

@@ -88,6 +88,7 @@ public final class StudyTest {
     var header = study.getHeader();
     check(header.overlay() && !header.signals() && !header.strategy(), "overlay only");
     check(header.name().equals("Kennedy Channeling Assistant"), "discoverable name");
+    check(header.menu().equals("qseworks"), "study menu");
     study.initialize(null);
     for (Slot slot : Slot.values())
       check(!study.getSettingsDescriptor().getSetting(slot.key()).isAllowUserDefaults(), "per-instance anchors");
