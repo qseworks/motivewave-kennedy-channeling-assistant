@@ -14,9 +14,12 @@ Mark the wave pivots on your MotiveWave chart. The study draws the **base**, **a
 
 1. Use a MotiveWave installation that supports Java 25 studies. Download `KennedyChannelingAssistant.jar` from the [v1.0.0 release](https://github.com/qseworks/motivewave-kennedy-channeling-assistant/releases/tag/v1.0.0) or [build it from source](#build-and-test). The source archives are for developers.
 2. On a temporary chart, choose **Study → All Studies → Import** and select the JAR. See [MotiveWave's import guide](https://docs.motivewave.com/knowledge-base/study/add-a-custom-study).
-3. Search for **Kennedy Channeling Assistant** or choose **Study → qseworks**. Start on a linear price chart with standard time bars and enough history to cover the whole count.
+3. For the current source build, choose **Study → qseworks → Kennedy Channeling Assistant**. The published v1.0.0 JAR uses **Study → QSE Works**. Both versions also appear in **All Studies**. Start on a linear price chart with standard time bars and enough history to cover the whole count.
 
-The v1.0.0 download has SHA-256 checksum `fb27e67f9092405af4649e7391ac8b531ce4062ee96f2342b22efed63a773265`.
+| JAR | SHA-256 |
+|---|---|
+| Published v1.0.0 | `88d153f8e4b588edfe59a7aff922caa2458185eade0de10bfc6b989ad9ac1369` |
+| Current `qseworks` build | `fb27e67f9092405af4649e7391ac8b531ce4062ee96f2342b22efed63a773265` |
 
 ## Mark a count
 
